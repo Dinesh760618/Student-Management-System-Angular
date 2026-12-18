@@ -1,0 +1,52 @@
+<!-- <div class="container mt-5">
+    <h2>Student Directory</h2>
+
+    <div class="row">
+        @for(student of students; track student.name){
+            <div class="col-md-4 mb-3 student-card">
+                <app-student
+                [name]="student.name"
+                [department]="student.department"
+                [year]="student.year">
+                </app-student>
+            </div>
+        }
+    </div>
+</div> -->
+
+<!-- @for(student of students; track student.name){
+                <app-student
+                [name]="student.name"
+                [department]="student.department"
+                [year]="student.year">
+                </app-student>
+        }  -->
+<!-- <app-student-form
+  [studentToEdit]="selectedStudent"
+  (studentAdded)="addStudent($event)">
+</app-student-form> -->
+
+<app-student-form
+  [studentToEdit]="selectedStudent"
+  (studentAdded)="addStudent($event)"
+  (studentUpdated)="updateStudent($event)">
+</app-student-form>
+
+<div class="container mt-5">
+    <h2 class="mb-4">Student Directory</h2>
+    <div class="row g-5">
+        @for (student of students; track student.name) {
+            <div class="col-md-4">
+                <app-student
+                    [name]="student.name"
+                    [department]="student.department"
+                    [year]="student.year"
+                    (detailsClicked)="showStudentDetails($event)"
+                    (removeRequested)="removeStudent($event)"
+                    (editRequested)="editstudent($event)">
+                </app-student>
+                
+            </div>
+        }
+    </div>
+</div>

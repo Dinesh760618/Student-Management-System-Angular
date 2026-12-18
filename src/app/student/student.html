@@ -1,0 +1,99 @@
+ <!-- <div class = "student-card  mt-4">
+    <h1>Student Information</h1>
+    <p>{{name() }}</p>
+    <p>{{department() }}</p>
+    <p>{{year() }}</p>
+    <button (click)="showDetails()">view details</button>
+</div> -->
+<!-- // to edit -->
+
+<div class="card h-100 shadow-sm">
+    <div class="card-body">
+        <h5 class="card-title">Student Information</h5>
+
+        <p class="card-text">{{ name() }}</p>
+        <p class="card-text">{{ department() }}</p>
+        <p class="card-text">{{ year() }}</p>
+        <div class="d-flex flex-row justify-content-between">
+          <div>
+            <button class="btn btn-primary" (click)="showDetails()">
+            View Details
+        </button>
+          </div>
+          <div>
+            <button class = "btn btn-danger" (click)="removeStudent()">remove student</button>
+          </div>
+          <div>
+            <button class="btn btn-warning" (click)="editStudent()">
+  Edit
+</button>
+          </div>
+        </div>
+    </div>
+</div>
+
+<!-- <div> -->
+    <!--@switch(year()){
+    @case('Final Year'){
+        <p> Welcome, Final year student.</p>
+    }
+    @case('Second Year'){
+        <p>Welcome, Second year student.</p>
+    }
+    @default{
+        <p>year not registered</p>
+    }
+    }
+
+    <button (click)="showDetails()" class="btn btn-primary">View Details</button>
+</div>
+
+
+
+<div class="container mt-4">
+  <h1 class="text-primary text-center">
+    Student Management System
+  </h1>
+
+  <div class="row mt-4">
+    <div class="col-md-4">
+      <div class="card p-3 bg-primary">
+        <h3>Arun</h3>
+        <p>Department: ECE</p>
+      </div>
+    </div>
+
+    <div class="col-md-4 ">
+      <div class="card p-3 bg-secondary">
+        <h3>Priya</h3>
+        <p>Department: CSE</p>
+      </div>
+    </div>
+
+    <div class="col-md-4 bg-success">
+      <div class="card p-3">
+        <h3>Karthik</h3>
+        <p>Department: IT</p>
+      </div>
+    </div>
+  </div>
+</div> -->
+
+
+<!-- <div class="container mt-4">
+  <h2 class="mb-4">Student Directory</h2>
+
+  <div class="row">
+    @for (student of students; track student.name) {
+      <div class="col-md-4 mb-3">
+        <app-student
+          [name]="students.name"
+          [department]="students.department"
+          [year]="students.year">
+        </app-student>
+      </div>
+    } @empty {
+      <p>No students found.</p>
+    }
+  </div>
+</div> -->
